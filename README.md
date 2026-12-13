@@ -1,2 +1,2 @@
 # RepAid
-An app for Union Representatives made by representatives.
+RepAid is a mobile-first workplace representation support platform designed to help trade union representatives ask better questions, locate trusted workplace resources and prepare more effectively for workplace issues.
