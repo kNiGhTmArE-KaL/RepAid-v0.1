@@ -1,2 +1,2 @@
-# RepAid-v0.1
+# RepAid
 An app for Union Representatives made by representatives.
